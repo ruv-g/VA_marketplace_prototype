@@ -1,0 +1,16 @@
+material,category,condition,image_file
+Seat Fabric A,Cabin Material,Good,seat_fabric_a.jpg
+Seat Fabric B,Cabin Material,Good,seat_fabric_b.jpg
+Plastic Panel C,Cabin Material,Good,plastic_panel_c.jpg
+Composite Panel D,Cabin Material,Good,composite_panel_d.jpg
+Overhead Bin E,Cabin Material,Good,overhead_bin_e.jpg
+Carpet F,Cabin Material,Good,carpet_f.jpg
+Seat Cushion G,Cabin Material,Good,seat_cushion_g.jpg
+Wall Panel H,Cabin Material,Good,wall_panel_h.jpg
+Tray Table I,Cabin Material,Good,tray_table_i.jpg
+Window Shade J,Cabin Material,Good,window_shade_j.jpg
+Curtain K,Cabin Material,Good,curtain_k.jpg
+Light Panel L,Cabin Material,Good,light_panel_l.jpg
+Galley Module M,Cabin Material,Good,galley_module_m.jpg
+Lavatory N,Cabin Material,Good,lavatory_n.jpg
+Flooring O,Cabin Material,Good,flooring_o.jpg
